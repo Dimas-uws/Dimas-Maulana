@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="/images/logo.png">
+  <title>Portofolio</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Tambahkan di <head> -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen">
+    <img src="/images/loading.png" alt="Loading..." class="loader-img">
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div><img src="/images/logo.png" alt="logo Dimas" class="navbar-brand"></div>
+    <div>
+      <button class="hamburger" id="hamburger">&#9776;</button>
+      <ul class="navbar-menu" id="navbar-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+  </div>
+  </nav>
+
+  <!-- Konten Website -->
+  <div class="content">
+    <main>
+      <section class="pembuka">
+        <div class="atas">
+          <h1>Welcome to My Website</h1>
+        </div>
+      </section>
+
+      <section class="about fade-animate" id="about">
+        <div style="max-width: 500px;">
+          <p>Hello,</p>
+          <h1>My Name Is Dimas Uwais</h1>
+          <h2>so here i make a portfolio website about myself, i am 16 years old and i study at indonesia developer school (KODEIN). from there i learn to make this website</h2>
+        </div>
+        <div class="garis" style="background-color: black; padding: 3px; padding-top: 620px; border-radius: 3px;"></div>
+        <div>
+          <img src="/images/abt.jpg" alt="Dimas Uwais">
+        </div>
+      </section>
+
+      <section class="projects" id="projects">
+        <div class="tema">
+          <div class="lrs"></div>
+          <h1>
+            This My Projects
+          </h1>
+        </div>
+        <button class="scroll-btn left" id="prevBtn">&#8592;</button>
+        <div class="my-pjrt-slider">
+          <div class="slide-content">
+            <img src="/images/code-2.png" alt="">
+            <div class="slide-text">
+              <div class="html">
+                <img src="/images/html.svg" alt="logo html">
+              </div>
+              <div class="css">
+                <img src="/images/css.svg" alt="logo css">
+              </div>
+            </div>
+            <a href="https://dimas-tugas-frontend.netlify.app/">
+              Live preview ↗︎ 
+            </a>
+          </div>
+        </div>
+        <div class="my-pjrt-slider">
+          <div class="slide-content">
+            <img src="/images/parfum.png" alt="">
+            <div class="slide-text">
+              <div class="blender">
+                <img src="/images/blender.svg" alt="logo blender">
+              </div>
+            </div>
+            <a href="http://127.0.0.1:5500/images/parfum.png">
+              Live preview ↗︎ 
+            </a>
+          </div>
+        </div>
+        <div class="my-pjrt-slider">
+          <div class="slide-content">
+            <img src="/images/img-code-3.png" alt="">
+            <div class="slide-text">
+              <div class="html">
+                <img src="/images/html.svg" alt="logo html">
+              </div>
+              <div class="css">
+                <img src="/images/css.svg" alt="logo css">
+              </div>
+              <div class="js">
+                <img src="/images/js.svg" alt="logo javascript">
+              </div>
+            </div>
+            <a href="https://deluxe-basbousa-6f5930.netlify.app/">
+              Live preview ↗︎ 
+            </a>
+          </div>
+        </div>
+        <div class="my-pjrt-slider">
+          <div class="slide-content">
+            <img src="/images/toko donat.png" alt="">
+            <div class="slide-text">
+              <div class="blender">
+                <img src="/images/blender.svg" alt="logo blender">
+              </div>
+              <div class="inkscape">
+                <img src="/images/inkscape.svg" alt="logo inkscape">
+              </div>
+            </div>
+            <a href="http://127.0.0.1:5500/images/toko%20donat.png">
+              Live preview ↗︎ 
+            </a>
+          </div>
+        </div>
+        <button class="scroll-btn right" id="nextBtn">&#8594;</button>
+      </section>
+
+      <section class="contact fade-animate" id="contact">
+        <div class="container animate">
+          <div class="header">
+            <h1 class="animate">Get In Touch</h1>
+            <p class="animate">I'd love to hear from you. Fill out the form below or reach me through my socials.</p>
+          </div>
+
+        <form class="contact-form">
+          <div class="form-group animate">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your Name" required>
+          </div>
+          <div class="form-group animate">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Your Email" required>
+          </div>
+          <div class="form-group animate">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="animate">Send Message</button>
+        </form>
+
+        <div class="socials animate">
+          <a href="https://www.instagram.com/ismii_dms/">Instagram</a>
+          <a href="https://wa.me/6285814527900/">Whatsapp</a>
+    </div>
+  </div>
+</section>
+
+      <section class="footer">
+        <div class="c1" style="display: flex; justify-content: center; gap: 150px; align-items: center;">
+          <div style="padding: 10px;">
+            <div style="padding: 10px; display: flex; align-items: center; justify-content: center;">
+              <img src="/images/logo.png" alt="logo dimas" class="image">
+            </div>
+            <div class="dimasctc" style="font-size: 20px; max-width: 450px;">
+              <div style="padding: 10px; text-align: center;">
+                <h1>Dream big, start small, <br> Contact me to collaborate.</h1>
+              </div>
+              <div class="gambar">
+                <a href="https://www.facebook.com/profile.php?id=61573439282274&locale=id_ID">
+                  <img src="/images/fb.svg" alt="">
+                </a>
+                <a href="https://github.com/Dimas-uws">
+                  <img src="/images/github.svg" alt="">
+                </a>
+                <a href="https://x.com/home">
+                  <img src="/images/twitter.svg" alt="">
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div style="padding: 10px;">
+            <div class="bungkus-bwh">
+              <a href="#about" class="nav-bawah" style="cursor: pointer; font-size: 17px;">About</a>
+            </div>
+            <div class="bungkus-bwh">
+              <a href="#projects" class="nav-bawah" style="cursor: pointer; font-size: 17px;">Projects</a>
+            </div>
+            <div class="bungkus-bwh">
+              <a href="#contact" class="nav-bawah" style="cursor: pointer; font-size: 17px;">Contact</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="ftr-bawah">
+        <div>
+          <p>&copy; Website Personal Dimas</p>
+        </div>
+        <div>
+          <a href="https://www.kodein.sch.id/">
+            <img src="/images/logo kdn.png" alt="Kodein sch">
+          </a>
+        </div>
+      </footer>
+
+    </main>
+  </div>
+
+  <script src="/script.js" defer></script>
+</body>
+</html>
